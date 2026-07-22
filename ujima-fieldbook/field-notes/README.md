@@ -1,0 +1,9 @@
+# Field Notes
+
+Chronological records of visits, meetings, tests, outages, and observations.
+
+Field notes are the primary evidence record. Stable facts should later be reflected in site pages; repeated patterns may become findings.
+
+## 2026
+
+- [`2026/2026-07-20-nkoarisambu-first-return.md`](2026/2026-07-20-nkoarisambu-first-return.md)

@@ -1,0 +1,5 @@
+# Local working material that must not be published automatically
+/local-review-media/
+/private/
+*.tmp
+.DS_Store
