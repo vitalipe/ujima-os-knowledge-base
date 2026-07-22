@@ -1,7 +1,7 @@
 ---
 type: requirements
 status: provisional
-last_updated: 2026-07-21
+last_updated: 2026-07-22
 ---
 
 # Field-Derived Requirements
@@ -16,19 +16,21 @@ Evidence:
 
 ## R2 — Preserve intentional user files through an explicit path
 
-A resettable environment must provide a clearly identified persistent location. File survival must not depend on users understanding hidden mount boundaries.
+A resettable environment must provide a clearly identified, documented, and adequately sized persistent location. File survival must not depend on hidden mount boundaries or informal staff handover.
 
 Evidence:
 
 - [`../ujima-fieldbook/findings/automatic-reset-protects-stability-but-can-destroy-work.md`](../ujima-fieldbook/findings/automatic-reset-protects-stability-but-can-destroy-work.md)
+- [`../ujima-fieldbook/field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md`](../ujima-fieldbook/field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md)
 
 ## R3 — Distribute teacher files without visiting every workstation
 
-A teacher must be able to make an activity, document, or video available across the room without copying it machine by machine.
+A teacher must be able to make an activity, PDF, exam document, or video available across the room without copying it machine by machine.
 
 Evidence:
 
 - [`../ujima-fieldbook/field-notes/2026/2026-07-20-nkoarisambu-first-return.md`](../ujima-fieldbook/field-notes/2026/2026-07-20-nkoarisambu-first-return.md)
+- [`../ujima-fieldbook/field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md`](../ujima-fieldbook/field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md)
 
 ## R4 — Local services must expose health and recovery
 
@@ -78,3 +80,12 @@ Evidence:
 
 - [`../ujima-fieldbook/sites/peace-matunda/2023-installation.md`](../ujima-fieldbook/sites/peace-matunda/2023-installation.md)
 - [`../ujima-fieldbook/sites/nkoarisambu/2024-installation.md`](../ujima-fieldbook/sites/nkoarisambu/2024-installation.md)
+
+## R10 — Separate whole-class presentation from workstation collaboration
+
+A teacher should be able to present shared material on one large classroom display while students use individual or shared workstations for interactive activity. Large workstation monitors and a front-of-class presentation display serve different purposes.
+
+Evidence:
+
+- [`../ujima-fieldbook/findings/open-access-and-structured-classroom-are-different-modes.md`](../ujima-fieldbook/findings/open-access-and-structured-classroom-are-different-modes.md)
+- [`../ujima-fieldbook/field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md`](../ujima-fieldbook/field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md)

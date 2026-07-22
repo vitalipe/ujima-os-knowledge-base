@@ -2,7 +2,7 @@
 type: site
 site: nkoarisambu
 status: active
-last_updated: 2026-07-21
+last_updated: 2026-07-22
 ---
 
 # Nkoarisambu Secondary School
@@ -21,4 +21,5 @@ last_updated: 2026-07-21
 - [`2024-installation.md`](2024-installation.md)
 - [`2026-current-condition.md`](2026-current-condition.md)
 - [`classroom-observations.md`](classroom-observations.md)
-- Dated evidence: [`../../field-notes/2026/2026-07-20-nkoarisambu-first-return.md`](../../field-notes/2026/2026-07-20-nkoarisambu-first-return.md)
+- Dated evidence, 2026-07-20: [`../../field-notes/2026/2026-07-20-nkoarisambu-first-return.md`](../../field-notes/2026/2026-07-20-nkoarisambu-first-return.md)
+- Dated evidence, 2026-07-22: [`../../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md`](../../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md)

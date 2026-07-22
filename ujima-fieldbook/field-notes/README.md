@@ -7,3 +7,4 @@ Field notes are the primary evidence record. Stable facts should later be reflec
 ## 2026
 
 - [`2026/2026-07-20-nkoarisambu-first-return.md`](2026/2026-07-20-nkoarisambu-first-return.md)
+- [`2026/2026-07-22-nkoarisambu-classroom-observation.md`](2026/2026-07-22-nkoarisambu-classroom-observation.md)

@@ -6,7 +6,7 @@ status: provisional
 participants:
   - Alex
   - Jacob
-last_updated: 2026-07-21
+last_updated: 2026-07-22
 ---
 
 # Nkoarisambu First Return Visit After Two Years
@@ -42,8 +42,7 @@ No students were present. Most workstations were personally tested at a basic le
 - Office software is important.
 - The software actually used is mainly the video player, LibreOffice, and browser.
 - Teachers have difficulty opening some documents in LibreOffice.
-- Files have been lost because the home directory is restored from a clean copy after reboot.
-- Teachers interpreted the file loss as their own mistake rather than a system problem.
+- Teachers reported that files saved in the ordinary reset area disappeared after reboot and interpreted the loss as their own mistake rather than a system problem. A later inspection established that `Downloads` and `Documents` are mounted from a separate persistent partition and are not part of the reset area.
 - Teachers distribute activities and videos with a USB drive, visiting each workstation one by one.
 - The room is used heavily, mainly in a library-like open-access mode and during otherwise unstructured time.
 - Stability is more important than comfort or additional features.
@@ -92,3 +91,7 @@ The lack of complaints should not be interpreted as absence of workflow problems
 - Fix document-opening workflows.
 - Inspect internet equipment and reception constraints.
 - Attend and document classroom sessions.
+
+## Later evidence
+
+The 2026-07-22 visit directly observed classroom use and clarified the reset and persistence model. See [`2026-07-22-nkoarisambu-classroom-observation.md`](2026-07-22-nkoarisambu-classroom-observation.md).
