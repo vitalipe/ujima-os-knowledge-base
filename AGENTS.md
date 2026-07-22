@@ -30,6 +30,9 @@ Do not duplicate the full same narrative across several files. The dated field n
 
 ## Editing rules
 
+- Treat `CONTEXT.md` as the canonical project glossary.
+- Use **UjimaOS** in prose.
+- Use `ujima-os-knowledge-base` for the repository name and the shorter `ujima-*` prefix for directories inside it.
 - Use ISO dates: `YYYY-MM-DD`.
 - Use English only.
 - Use first names by default.
@@ -55,6 +58,7 @@ Do not duplicate the full same narrative across several files. The dated field n
 - State when people or children are visible.
 - Do not identify children in filenames or captions.
 - Only publish media with appropriate permission.
+- Do not apply the repository's text license to media; media remains all rights reserved unless an asset states otherwise.
 - Prefer a small number of representative images in narrative pages; the catalog may contain the larger archive.
 - Do not infer consent from the existence of a file.
 

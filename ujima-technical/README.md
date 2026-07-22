@@ -1,4 +1,4 @@
-# Ujima Technical Knowledge
+# UjimaOS Technical Knowledge
 
 This section contains implementation details separated from the field record and general product reasoning.
 

@@ -6,7 +6,7 @@ last_updated: 2026-07-21
 
 # Purpose and Scope
 
-The Ujima Fieldbook is a public, boots-on-the-ground knowledge base about practical computer access work in Tanzania.
+The UjimaOS Fieldbook is a public, boots-on-the-ground knowledge base about practical computer access work in Tanzania.
 
 Its purpose is to preserve operational knowledge that the team and others may find useful:
 
@@ -36,7 +36,7 @@ Field notes may be published immediately after writing. Because they may be inco
 
 ## Audience
 
-- Ujima team members
+- UjimaOS team members
 - schools and community spaces considering similar work
 - technical and operational practitioners
 - potential partners seeking an unpolished account of field reality

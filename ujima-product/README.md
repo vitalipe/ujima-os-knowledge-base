@@ -1,4 +1,4 @@
-# Ujima Product Knowledge
+# UjimaOS Product Knowledge
 
 This section contains product reasoning separated from raw field evidence.
 

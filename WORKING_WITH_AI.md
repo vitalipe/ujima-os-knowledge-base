@@ -5,7 +5,7 @@ The repository is designed so a maintainer can provide disorganized notes and le
 ## Standard intake prompt
 
 ```text
-Ingest the following brain dump into the Ujima Knowledge Base.
+Ingest the following brain dump into the UjimaOS Knowledge Base.
 Follow AGENTS.md.
 Do not add facts.
 Create or update the dated field note, site snapshot, findings, product implications,

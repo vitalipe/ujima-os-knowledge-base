@@ -2,12 +2,13 @@
 type: media-catalog
 status: active
 publication_status: approved
-last_updated: 2026-07-21
+reuse_status: restricted
+last_updated: 2026-07-22
 ---
 
 # Media Catalog
 
-The team has vetted every asset in the current archive and approved it for public sharing. Children remain unnamed.
+The team has vetted every asset in the current archive and approved UjimaOS to publish it. Third-party reuse is not licensed. Children remain unnamed.
 
 | File | Description | Children visible |
 |---|---|---:|

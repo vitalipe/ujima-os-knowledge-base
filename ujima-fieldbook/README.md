@@ -1,6 +1,6 @@
-# Ujima Fieldbook
+# UjimaOS Fieldbook
 
-The fieldbook is the evidence layer of the Ujima Knowledge Base.
+The fieldbook is the evidence layer of the UjimaOS Knowledge Base.
 
 It records:
 

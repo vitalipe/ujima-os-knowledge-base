@@ -26,7 +26,7 @@ It does not establish one universal hardware configuration for every site.
 
 ## Product implication
 
-Site assessment and physical deployment guidance should be treated as core Ujima work, not optional installation advice.
+Site assessment and physical deployment guidance should be treated as core UjimaOS work, not optional installation advice.
 
 ## Evidence links
 
