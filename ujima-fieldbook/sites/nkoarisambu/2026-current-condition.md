@@ -1,79 +1,79 @@
 ---
 type: site-status
 site: nkoarisambu
-date: 2026-07-20
+date: 2026-07-22
 status: provisional
-last_updated: 2026-07-21
+last_updated: 2026-07-22
 ---
 
-# Nkoarisambu Current Condition — First 2026 Return
+# Nkoarisambu Current Condition - July 2026
 
-This snapshot is based on the first visit after approximately two years. Most workstations received only basic testing, not deep diagnostics.
+This snapshot combines evidence from visits on 2026-07-20 and 2026-07-22. Workstations received basic observation rather than deep hardware or storage diagnostics.
 
 ## Hardware
 
-- All 10 Raspberry Pi computers appeared operational.
-- One workstation was missing an HDMI adapter.
-- Each workstation used a 24-inch monitor.
-- School staff valued the large monitors because two or three students can work around one computer.
-- Wireless keyboards and mice remained in use and were described as a significant improvement.
-- Wireless peripherals need clear workstation labels.
-- Headphones were considered adequate.
-- The school would also like speakers.
+- All 10 Raspberry Pi computers appeared operational during the first return visit, and no failed Raspberry Pi was identified on 2026-07-22.
+- One workstation was missing an HDMI adapter on 2026-07-20.
+- Each workstation uses a 24-inch monitor.
+- Wireless keyboards and mice remain in use.
+- School staff report that the monitors allow two or three students to share one workstation. This benefit was not directly observed during the 2026-07-22 classroom session.
+- Staff describe wireless keyboards and mice as a significant improvement and want peripherals labelled by workstation.
+- Headphones are acceptable to staff, and speakers are also wanted.
 
 ## Local infrastructure
 
-- The original Raspberry Pi content and file server was no longer operational.
-- The lab had no functioning local content server.
-- The school purchased a Windows computer and attempted to use it to fill part of the file-server gap.
+- The original Raspberry Pi content and file server is not operational.
+- The inactive server previously provided local file sharing, Kiwix content, video storage, and internet gateway functions.
+- Its `share` network mount is therefore unavailable on clients.
+- The server's failure mode has not been diagnosed.
+- The school purchased a Windows computer and attempted to fill part of the file-sharing gap. Its current role remains unknown.
+
+## Storage and reset model
+
+- The ordinary home-directory state is replaced with a clean copy after reboot.
+- `Downloads` and `Documents` are mounted from a separate persistent partition and are not part of the reset area.
+- The persistent partition appears to be approximately 6 GB. Vitali identified the small size as a configuration mistake in the team's 2024 installation.
+- Teachers use `Downloads` and `Documents` for persistent teaching materials.
+- Teachers learned the distinction between reset and persistent locations informally rather than from clear documentation.
+- As teachers changed, some of this operational knowledge was lost.
+- Staff report that limited persistent capacity has forced a teacher to delete another subject teacher's material before adding new files.
+
+The evidence does not show teacher error or deletion of all user files on reboot.
+
+## Software and document workflows
+
+Office software, a browser, and a PDF reader were directly observed on 2026-07-22. Staff also report using video playback and describe PDFs, exams, office documents, and other learning materials as important. They described using PDF files containing exam questions while students answer on paper; whether they use other exam workflows remains unknown.
+
+Teachers currently distribute material by downloading it to an Android phone, moving it to a USB drive, and copying it to each workstation individually. The inactive local server has removed the former network-based shared-content path.
+
+Teachers have reported difficulty opening some documents in LibreOffice. The affected formats and failure modes remain unknown.
 
 ## Internet
 
-- The school had an unlimited mobile-data plan.
-- Internet access was unavailable because of equipment problems.
-- Cellular reception at the site was poor.
-- The connection relied on an improvised router setup using ordinary consumer equipment.
-- Staff reported that the connection was effectively unusable when shared across 10 computers.
+- Internet was unavailable in both computer rooms during the 2026-07-22 visit.
+- The LTSP client network used wired Ethernet, while the team's Raspberry Pi/Ubuntu installation used Wi-Fi.
+- Staff report that both rooms previously had internet access.
+- Staff report that the school has an unlimited cellular-data plan and poor reception.
+- The relationship between cellular service, Wi-Fi, and wired Ethernet, as well as the failure cause, has not been verified.
 
-## Software and files
-
-Reported software in actual use:
-
-- video player,
-- LibreOffice,
-- browser.
-
-Teachers reported difficulty opening documents in LibreOffice.
-
-The boot script restored a clean home directory, but files saved inside the reset area were deleted. This caused file loss and confusion. Staff assumed the problem was their own mistake rather than a system design issue.
-
-Teachers currently distribute activities and videos by carrying a USB drive between workstations and copying files one machine at a time.
+No specific internet device has been established as broken, and the available evidence does not establish that internet at the site is inherently unusable.
 
 ## Usage
 
-School staff described the room as heavily used, mainly in a library-like, open-access mode and as a useful activity during otherwise unstructured time.
+Staff describe the Raspberry Pi room as heavily used for open-access or library-like activity, teacher preparation, and document sharing. During the 2026-07-22 visit, three teachers were present, at least one appeared to be preparing lesson material, and several students were briefly present before leaving.
 
-No students were present during the first visit, so direct usage observation remains pending.
+The visit did not directly observe a structured lesson in the Raspberry Pi room. Staff would like more structured lessons, but the desired workflow and current blockers remain unclear. Current open-access use does not by itself establish the school's preferred operating model.
 
-Physical evidence supporting substantial use included:
+Physical evidence supporting substantial use includes replacement of wireless-keyboard batteries and damaged peripherals, along with the school's attempt to recreate local file sharing.
 
-- replacement of wireless-keyboard batteries,
-- replacement of some keyboards and headphones,
-- purchase of an additional Windows computer,
-- and attempts by the school to recreate local file sharing.
+## Stated priorities and needs
 
-## School requests
-
-The school asked for help with:
-
-- software in the Raspberry Pi lab,
-- internet access,
-- and two broken older laptop workstations in the nearby LTSP lab.
-
-## Stated priority
-
-School staff explicitly stated that stability is more important than comfort or additional features.
+- Staff value stability more than comfort or additional features.
+- Manual document distribution needs a room-wide alternative.
+- Persistent and disposable storage locations need to be visibly distinguishable and documented.
+- Staff report that persistent teaching material has exceeded the available capacity.
 
 ## Evidence
 
-See the full dated note: [`../../field-notes/2026/2026-07-20-nkoarisambu-first-return.md`](../../field-notes/2026/2026-07-20-nkoarisambu-first-return.md).
+- [`../../field-notes/2026/2026-07-20-nkoarisambu-first-return.md`](../../field-notes/2026/2026-07-20-nkoarisambu-first-return.md)
+- [`../../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md`](../../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md)

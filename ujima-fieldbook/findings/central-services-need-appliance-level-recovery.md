@@ -2,31 +2,33 @@
 type: finding
 status: provisional
 confidence: medium
-last_updated: 2026-07-21
+last_updated: 2026-07-22
 ---
 
 # Central Services Need Appliance-Level Recovery
 
 ## Finding
 
-A local content and file server can become a silent single point of failure when local staff cannot diagnose or restore it.
+A valuable local service can become a silent single point of failure when local staff cannot determine its health, ownership, or recovery path.
 
 ## Evidence
 
-- The Nkoarisambu client computers remained operational after two years.
-- The separate Raspberry Pi content and SMB server was no longer operational.
-- Offline content and shared file distribution disappeared with it.
-- The school purchased a Windows computer and attempted to recreate file sharing.
+- The Nkoarisambu Raspberry Pi clients remained usable after the original separate content and file server stopped operating.
+- The inactive server removed Kiwix content, video storage, internet gateway functions, and the `share` network mount.
+- Teachers now distribute files to Raspberry Pi workstations one at a time with USB storage.
+- The school purchased a Windows computer and attempted to recreate file sharing, but its current role is unknown.
+- Staff reported that the central LTSP server sometimes fails, but the reason, frequency, recovery process, and operational impact were not established.
 
-## Unknown
+## What this does not establish
 
-The original server's failure mode has not yet been diagnosed.
+The evidence does not establish one failure mode for either server, and it does not show that all central servers or LTSP systems inevitably fail.
 
 ## Product implication
 
-A future local server should expose obvious health status, recover after power loss, and be replaceable or restorable without command-line expertise.
+A future local service should expose obvious health and ownership, recover cleanly after interruption, and have a replacement or restoration path suitable for local operators.
 
 ## Evidence links
 
 - [`../sites/nkoarisambu/2024-installation.md`](../sites/nkoarisambu/2024-installation.md)
 - [`../sites/nkoarisambu/2026-current-condition.md`](../sites/nkoarisambu/2026-current-condition.md)
+- [`../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md`](../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md)

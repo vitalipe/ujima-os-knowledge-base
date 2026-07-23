@@ -4,7 +4,7 @@ site: nkoarisambu
 date: 2024-07
 status: historical
 ujimaos: false
-last_updated: 2026-07-21
+last_updated: 2026-07-22
 ---
 
 # Nkoarisambu 2024 Installation
@@ -16,6 +16,7 @@ last_updated: 2026-07-21
 - 24-inch monitors
 - Wireless USB keyboards and mice
 - Headphones
+- Wi-Fi networking
 
 The wireless peripheral choice and automatic home-directory reset were carried over from lessons learned at Peace Matunda.
 
@@ -41,10 +42,10 @@ A separate Raspberry Pi with a 1 TB external hard drive provided:
 
 Each client exposed:
 
-1. one SMB-backed shared directory, and
-2. one persistent local directory stored on a separate partition and preserved across reboots.
+1. a `share` directory backed by SMB from the local server, and
+2. persistent `Downloads` and `Documents` directories mounted from a separate client partition.
 
-The rest of the home directory was reset to a clean copy during boot.
+The ordinary home-directory state was reset to a clean copy during boot. The mounted `Downloads` and `Documents` directories were preserved across reboots.
 
 ## Nearby LTSP classroom
 
