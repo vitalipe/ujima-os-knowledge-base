@@ -9,3 +9,7 @@ Use numbered decision records:
 A decision should include context, evidence, alternatives, decision, and consequences.
 
 See [`0000-template.md`](0000-template.md).
+
+## Records
+
+- [`0001-rollback-is-for-machines.md`](0001-rollback-is-for-machines.md) - reserve A/B rollback for automatic machine recovery.
