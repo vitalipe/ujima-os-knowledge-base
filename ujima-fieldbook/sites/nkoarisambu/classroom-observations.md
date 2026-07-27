@@ -3,7 +3,7 @@ type: classroom-observation
 site: nkoarisambu
 date: 2026-07-22
 status: provisional
-last_updated: 2026-07-22
+last_updated: 2026-07-27
 ---
 
 # Nkoarisambu Classroom Observations
@@ -52,9 +52,26 @@ The staff-reported small-group benefit of a 24-inch workstation monitor is separ
 - Whole-class presentation and interactive workstation use are complementary but distinct workflows.
 - Current open-access use of the Raspberry Pi room does not establish that it is the school's preferred mode.
 
+## Later after-school inspection
+
+A short inspection on 2026-07-24 occurred without students and was not a classroom observation. It clarified several room-level facts:
+
+Direct observations:
+
+- The LTSP room has exactly 20 laptop workstations.
+- Eighteen laptops powered on and reached the login screen. Applications and full operation were not checked one by one.
+- One laptop did not establish an Ethernet link with several known-good cables, and one did not power on.
+- Several laptop keyboards had visible missing or damaged keys; the number was not counted.
+- A teacher logged into one client with a numbered account corresponding to the workstation number.
+
+Reported by the teacher:
+
+- On 2026-07-24, the teacher stated that students do not have personal accounts and use numbered workstation accounts instead.
+
+This conflicts with the unclear account description recorded on 2026-07-22. Vitali believes he most likely misunderstood the earlier explanation. In either case, the observed workflow indicates that personal student accounts are not widely used.
+
 ## Unknowns
 
-- Exact LTSP laptop count and account model
 - Frequency, cause, recovery process, and impact of reported LTSP server failures
 - How much of the Reneal teacher interface is used during normal lessons
 - Whether the school uses other exam workflows
@@ -63,4 +80,5 @@ The staff-reported small-group benefit of a 24-inch workstation monitor is separ
 
 ## Evidence
 
-See the full dated note: [`../../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md`](../../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md).
+- [`../../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md`](../../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md)
+- [`../../field-notes/2026/2026-07-24-nkoarisambu-ltsp-room-inspection.md`](../../field-notes/2026/2026-07-24-nkoarisambu-ltsp-room-inspection.md)

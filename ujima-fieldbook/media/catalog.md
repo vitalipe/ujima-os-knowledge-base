@@ -3,7 +3,7 @@ type: media-catalog
 status: active
 publication_status: approved
 reuse_status: restricted
-last_updated: 2026-07-22
+last_updated: 2026-07-27
 ---
 
 # Media Catalog
@@ -34,6 +34,9 @@ The team has vetted every asset in the current archive and approved UjimaOS to p
 | [`2024/nkoarisambu/desktop.jpg`](2024/nkoarisambu/desktop.jpg) | Nkoarisambu desktop workstation with a 24-inch monitor. | No |
 | [`2024/nkoarisambu/internal-content-system.jpg`](2024/nkoarisambu/internal-content-system.jpg) | Internal web portal displayed on a Nkoarisambu workstation. | No |
 | [`2024/team.jpg`](2024/team.jpg) | Team photograph from 2024. | No |
+| [`2026/nkoarisambu/LTSP/laptop_bad_eth.jpeg`](2026/nkoarisambu/LTSP/laptop_bad_eth.jpeg) | Ethernet cable seated in an LTSP laptop port during testing; the image alone does not establish the port fault. | No |
+| [`2026/nkoarisambu/LTSP/laptop_keyboard0.jpeg`](2026/nkoarisambu/LTSP/laptop_keyboard0.jpeg) | LTSP laptop keyboard with visibly missing components. | No |
+| [`2026/nkoarisambu/LTSP/laptop_keyboard1.jpeg`](2026/nkoarisambu/LTSP/laptop_keyboard1.jpeg) | LTSP laptop keyboard with multiple visibly missing keys. | No |
 
 ## Metadata check
 

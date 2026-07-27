@@ -2,7 +2,7 @@
 type: finding
 status: provisional
 confidence: high
-last_updated: 2026-07-21
+last_updated: 2026-07-27
 ---
 
 # The Physical Layer Is Part of the Product
@@ -17,12 +17,13 @@ Computer-room durability depends on dust, cabling, peripheral choice, power equi
 - Wired keyboards and exposed cables degraded significantly with younger users.
 - Suitable cable-management equipment was difficult to obtain locally.
 - Wireless peripherals were reported as a major improvement at Nkoarisambu.
+- On 2026-07-24, several Nkoarisambu LTSP laptop keyboards had visibly missing or damaged keys, and at least two Ethernet cable plugs did not latch securely.
 - A large UPS was considered necessary during the Peace Matunda installation because of severe power instability.
 - By 2024, local grid reliability had improved enough that the Nkoarisambu room was deployed without a room-level UPS.
 
 ## What this does not establish
 
-It does not establish one universal hardware configuration for every site.
+It does not establish one universal hardware configuration for every site, or that all used laptops and wired networks will develop the same faults.
 
 ## Product implication
 
@@ -32,3 +33,4 @@ Site assessment and physical deployment guidance should be treated as core Ujima
 
 - [`../sites/peace-matunda/2024-review.md`](../sites/peace-matunda/2024-review.md)
 - [`../sites/nkoarisambu/2026-current-condition.md`](../sites/nkoarisambu/2026-current-condition.md)
+- [`../field-notes/2026/2026-07-24-nkoarisambu-ltsp-room-inspection.md`](../field-notes/2026/2026-07-24-nkoarisambu-ltsp-room-inspection.md)
