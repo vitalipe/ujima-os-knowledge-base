@@ -37,6 +37,7 @@ The team has vetted every asset in the current archive and approved UjimaOS to p
 | [`2026/nkoarisambu/LTSP/laptop_bad_eth.jpeg`](2026/nkoarisambu/LTSP/laptop_bad_eth.jpeg) | Ethernet cable seated in an LTSP laptop port during testing; the image alone does not establish the port fault. | No |
 | [`2026/nkoarisambu/LTSP/laptop_keyboard0.jpeg`](2026/nkoarisambu/LTSP/laptop_keyboard0.jpeg) | LTSP laptop keyboard with visibly missing components. | No |
 | [`2026/nkoarisambu/LTSP/laptop_keyboard1.jpeg`](2026/nkoarisambu/LTSP/laptop_keyboard1.jpeg) | LTSP laptop keyboard with multiple visibly missing keys. | No |
+| [`2026/nkoarisambu/low.jpeg`](2026/nkoarisambu/low.jpeg) | Small low-battery notification displayed for a wireless keyboard on a Nkoarisambu workstation. | No |
 
 ## Metadata check
 

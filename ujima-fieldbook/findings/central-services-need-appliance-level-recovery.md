@@ -19,6 +19,7 @@ A valuable local service can become a silent single point of failure when local 
 - The school purchased a Windows computer and attempted to recreate file sharing, but its current role is unknown.
 - Staff reported that the central LTSP server sometimes fails, but the reason, frequency, recovery process, and operational impact were not established.
 - On 2026-07-24, one LTSP server restart ended at a blank black screen and a subsequent restart succeeded. The server also displayed an unspecified warning or error that could not be inspected without administrative access.
+- On 2026-07-26, the Raspberry Pi content server was found without an SD card, its original 1 TB USB content drive produced I/O errors and could not be recovered, and the room's Wi-Fi router tested successfully.
 
 ## What this does not establish
 
@@ -34,3 +35,4 @@ A future local service should expose obvious health and ownership, recover clean
 - [`../sites/nkoarisambu/2026-current-condition.md`](../sites/nkoarisambu/2026-current-condition.md)
 - [`../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md`](../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md)
 - [`../field-notes/2026/2026-07-24-nkoarisambu-ltsp-room-inspection.md`](../field-notes/2026/2026-07-24-nkoarisambu-ltsp-room-inspection.md)
+- [`../field-notes/2026/2026-07-26-nkoarisambu-raspberry-pi-lab-repair.md`](../field-notes/2026/2026-07-26-nkoarisambu-raspberry-pi-lab-repair.md)

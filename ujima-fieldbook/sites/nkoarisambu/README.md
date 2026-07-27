@@ -24,3 +24,4 @@ last_updated: 2026-07-27
 - Dated evidence, 2026-07-20: [`../../field-notes/2026/2026-07-20-nkoarisambu-first-return.md`](../../field-notes/2026/2026-07-20-nkoarisambu-first-return.md)
 - Dated evidence, 2026-07-22: [`../../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md`](../../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md)
 - Dated evidence, 2026-07-24: [`../../field-notes/2026/2026-07-24-nkoarisambu-ltsp-room-inspection.md`](../../field-notes/2026/2026-07-24-nkoarisambu-ltsp-room-inspection.md)
+- Dated evidence, 2026-07-26: [`../../field-notes/2026/2026-07-26-nkoarisambu-raspberry-pi-lab-repair.md`](../../field-notes/2026/2026-07-26-nkoarisambu-raspberry-pi-lab-repair.md)

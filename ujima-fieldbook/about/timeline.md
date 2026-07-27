@@ -1,7 +1,7 @@
 ---
 type: timeline
 status: active
-last_updated: 2026-07-21
+last_updated: 2026-07-27
 ---
 
 # Timeline
@@ -32,5 +32,5 @@ last_updated: 2026-07-21
 
 - Vitali returned for approximately two months of field work.
 - The main new project is a community digital-library space in the center of the village.
-- The first return visit to Nkoarisambu found all 10 Raspberry Pi clients operational, but the local server and internet access unavailable.
+- The first return visit to Nkoarisambu found that all 10 Raspberry Pi clients appeared operational under a basic check, but the local server and internet access were unavailable. A deeper inspection on 2026-07-26 confirmed nine operational clients; the tenth did not boot.
 - The field lessons are now being organized into this knowledge base and used to inform UjimaOS.

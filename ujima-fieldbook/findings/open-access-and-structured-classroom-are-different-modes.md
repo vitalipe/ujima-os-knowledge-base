@@ -2,7 +2,7 @@
 type: finding
 status: provisional
 confidence: medium
-last_updated: 2026-07-22
+last_updated: 2026-07-27
 ---
 
 # Open Access and Structured Classroom Use Are Different Modes
@@ -20,6 +20,7 @@ Independent, library-like use and coordinated teacher-led use are distinct opera
 - Mirrored video showed lag and screen tearing, while ordinary PDF use did not show the same observed performance problem.
 - A structured lesson was not directly observed in the Raspberry Pi room.
 - Staff said they want more structured use of that room, but the desired workflow and current blockers remain unclear.
+- On 2026-07-26, one Raspberry Pi had been changed to a separate password-protected teacher account. Alex asked the team to return it to the common setup because shared computers should not be limited to one person.
 
 ## Display distinction
 
@@ -35,10 +36,11 @@ Teachers separately requested one large front-of-class display for whole-class m
 
 ## Product implication
 
-UjimaOS should preserve independent use while supporting coordinated document distribution and optional structured-lesson workflows. Whole-class presentation should be treated separately from interactive work on student workstations.
+UjimaOS should preserve independent use while supporting coordinated document distribution and optional structured-lesson workflows. Ordinary account changes should not permanently reserve a shared workstation for one person. Whole-class presentation should be treated separately from interactive work on student workstations.
 
 ## Evidence links
 
 - [`../field-notes/2026/2026-07-20-nkoarisambu-first-return.md`](../field-notes/2026/2026-07-20-nkoarisambu-first-return.md)
 - [`../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md`](../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md)
+- [`../field-notes/2026/2026-07-26-nkoarisambu-raspberry-pi-lab-repair.md`](../field-notes/2026/2026-07-26-nkoarisambu-raspberry-pi-lab-repair.md)
 - [`../sites/nkoarisambu/classroom-observations.md`](../sites/nkoarisambu/classroom-observations.md)

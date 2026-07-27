@@ -1,7 +1,7 @@
 ---
 type: product-questions
 status: active
-last_updated: 2026-07-21
+last_updated: 2026-07-27
 ---
 
 # Open Product Questions
@@ -28,6 +28,7 @@ last_updated: 2026-07-21
 
 - Can local caching and text-first access make intermittent mobile data useful?
 - How should the system represent the difference between connected, slow, and effectively unusable internet?
+- Should UjimaOS support Bluetooth tethering, and what priority should it have relative to Wi-Fi and a shared cellular router?
 
 ## Applications
 

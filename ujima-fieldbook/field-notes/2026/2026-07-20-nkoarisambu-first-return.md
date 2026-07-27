@@ -6,7 +6,7 @@ status: provisional
 participants:
   - Alex
   - Jacob
-last_updated: 2026-07-22
+last_updated: 2026-07-27
 ---
 
 # Nkoarisambu First Return Visit After Two Years
@@ -95,3 +95,5 @@ The lack of complaints should not be interpreted as absence of workflow problems
 ## Later evidence
 
 The 2026-07-22 visit directly observed classroom use and clarified the reset and persistence model. See [`2026-07-22-nkoarisambu-classroom-observation.md`](2026-07-22-nkoarisambu-classroom-observation.md).
+
+A deeper inspection on 2026-07-26 corrected the initial impression that all 10 clients were operational. Nine were confirmed operational; the tenth did not boot when tested with known-good display and power connections. See [`2026-07-26-nkoarisambu-raspberry-pi-lab-repair.md`](2026-07-26-nkoarisambu-raspberry-pi-lab-repair.md).

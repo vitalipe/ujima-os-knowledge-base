@@ -1,7 +1,7 @@
 ---
 type: requirements
 status: provisional
-last_updated: 2026-07-22
+last_updated: 2026-07-27
 ---
 
 # Field-Derived Requirements
@@ -58,7 +58,7 @@ Evidence:
 
 ## R7 — Support independent use without requiring an active teacher session
 
-The system must remain suitable for library-like, open-access use.
+The system must remain suitable for library-like, open-access use. Ordinary account changes must not permanently reserve a shared workstation for one person.
 
 Evidence:
 
@@ -68,9 +68,12 @@ Evidence:
 
 Peripherals, stations, and local services should be clearly labelled and simple to associate with the correct workstation.
 
+Peripheral battery state and missing removable receivers should be visible without requiring a detailed desktop inspection.
+
 Evidence:
 
 - [`../ujima-fieldbook/sites/nkoarisambu/2026-current-condition.md`](../ujima-fieldbook/sites/nkoarisambu/2026-current-condition.md)
+- [`../ujima-fieldbook/field-notes/2026/2026-07-26-nkoarisambu-raspberry-pi-lab-repair.md`](../ujima-fieldbook/field-notes/2026/2026-07-26-nkoarisambu-raspberry-pi-lab-repair.md)
 
 ## R9 — Recover cleanly from abrupt power loss
 

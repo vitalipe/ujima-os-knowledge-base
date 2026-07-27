@@ -1,42 +1,53 @@
 ---
 type: site-status
 site: nkoarisambu
-date: 2026-07-22
+date: 2026-07-26
 status: provisional
-last_updated: 2026-07-22
+last_updated: 2026-07-27
 ---
 
 # Nkoarisambu Current Condition - July 2026
 
-This snapshot combines evidence from visits on 2026-07-20 and 2026-07-22. Workstations received basic observation rather than deep hardware or storage diagnostics.
+This snapshot combines evidence from visits between 2026-07-20 and 2026-07-26. The 2026-07-26 visit included backup, reflash, storage resizing, and direct boot testing of the Raspberry Pi clients.
 
 ## Hardware
 
-- All 10 Raspberry Pi computers appeared operational during the first return visit, and no failed Raspberry Pi was identified on 2026-07-22.
-- One workstation was missing an HDMI adapter on 2026-07-20.
-- Each workstation uses a 24-inch monitor.
-- Wireless keyboards and mice remain in use.
+- Nine Raspberry Pi clients were confirmed operational after reflash and testing on 2026-07-26.
+- A tenth Pi did not boot with a known-good display connection, power supply, and inserted SD card. It showed blinking activity and was taken by Vitali for diagnosis.
+- The earlier basic inspections had not established full operation of the tenth client.
+- All 10 24-inch monitors worked.
+- Four unreliable micro-HDMI cables were replaced with micro-HDMI-to-HDMI adapters and standard HDMI cables; the replacement connections worked reliably during testing.
+- Wireless keyboard-and-mouse combinations remain in use and depend on one USB receiver per set.
+- At departure on 2026-07-26, three receivers and two mice were missing, leaving six clients immediately usable.
+- On 2026-07-27, Alex reported that all three receivers and both mice had been found after teachers had used them with laptops and forgotten to return them. The team did not independently retest them.
+- Three USB headsets were present but were not tested.
+- Several clients displayed low-battery warnings for wireless input devices.
 - School staff report that the monitors allow two or three students to share one workstation. This benefit was not directly observed during the 2026-07-22 classroom session.
 - Staff describe wireless keyboards and mice as a significant improvement and want peripherals labelled by workstation.
 - Headphones are acceptable to staff, and speakers are also wanted.
 
 ## Local infrastructure
 
-- The original Raspberry Pi content and file server is not operational.
+- The original Raspberry Pi content and file server remains non-operational and was found without an SD card.
+- Staff reported that its SD card had been used to replace a failed client card.
+- The original 1 TB USB content drive produced I/O errors and could not be recovered.
+- The room's Wi-Fi router was located and tested successfully.
 - The inactive server previously provided local file sharing, Kiwix content, video storage, and internet gateway functions.
 - Its `share` network mount is therefore unavailable on clients.
-- The server's failure mode has not been diagnosed.
 - The school purchased a Windows computer and attempted to fill part of the file-sharing gap. Its current role remains unknown.
 
 ## Storage and reset model
 
 - The ordinary home-directory state is replaced with a clean copy after reboot.
 - `Downloads` and `Documents` are mounted from a separate persistent partition and are not part of the reset area.
-- The persistent partition appears to be approximately 6 GB. Vitali identified the small size as a configuration mistake in the team's 2024 installation.
+- On 2026-07-26, all nine working clients were reflashed with a common plain Ubuntu image.
+- Existing persistent files were backed up before reflash and restored afterward.
+- The persistent partition mounted at `Downloads` and `Documents` was resized to approximately 20 GB on all nine clients.
+- One client SD card produced I/O errors during flashing and was replaced.
 - Teachers use `Downloads` and `Documents` for persistent teaching materials.
 - Teachers learned the distinction between reset and persistent locations informally rather than from clear documentation.
 - As teachers changed, some of this operational knowledge was lost.
-- Staff report that limited persistent capacity has forced a teacher to delete another subject teacher's material before adding new files.
+- Before the resize, staff reported that the former approximately 6 GB capacity had forced a teacher to delete another subject teacher's material before adding new files.
 
 The evidence does not show teacher error or deletion of all user files on reboot.
 
@@ -66,14 +77,19 @@ The visit did not directly observe a structured lesson in the Raspberry Pi room.
 
 Physical evidence supporting substantial use includes replacement of wireless-keyboard batteries and damaged peripherals, along with the school's attempt to recreate local file sharing.
 
+One client had been changed to a separate password-protected teacher account. Alex requested that it be returned to the common setup because no shared computer should be limited to one person. The team backed up its files, reflashed it, and restored the files.
+
 ## Stated priorities and needs
 
 - Staff value stability more than comfort or additional features.
 - Manual document distribution needs a room-wide alternative.
 - Persistent and disposable storage locations need to be visibly distinguishable and documented.
-- Staff report that persistent teaching material has exceeded the available capacity.
+- Peripheral battery warnings need to be visible enough to prompt action.
+- Small removable receivers need an ownership and return workflow.
+- Alex stated that shared computers should not become restricted to individual users.
 
 ## Evidence
 
 - [`../../field-notes/2026/2026-07-20-nkoarisambu-first-return.md`](../../field-notes/2026/2026-07-20-nkoarisambu-first-return.md)
 - [`../../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md`](../../field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md)
+- [`../../field-notes/2026/2026-07-26-nkoarisambu-raspberry-pi-lab-repair.md`](../../field-notes/2026/2026-07-26-nkoarisambu-raspberry-pi-lab-repair.md)

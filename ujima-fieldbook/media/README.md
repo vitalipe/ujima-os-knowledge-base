@@ -8,7 +8,7 @@ All media currently in this archive has been vetted by the team and approved for
 - [`2024/peace-matunda/`](2024/peace-matunda/)
 - [`2024/nkoarisambu/`](2024/nkoarisambu/)
 - [`2024/team.jpg`](2024/team.jpg)
-- [`2026/nkoarisambu/LTSP/`](2026/nkoarisambu/LTSP/)
+- [`2026/nkoarisambu/`](2026/nkoarisambu/)
 - [`catalog.md`](catalog.md)
 
 ## Publication rules

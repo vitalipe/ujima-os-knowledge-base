@@ -1,7 +1,7 @@
 ---
 type: technical-history
 status: incomplete
-last_updated: 2026-07-22
+last_updated: 2026-07-27
 ---
 
 # Boot-Time Home-Directory Reset
@@ -28,7 +28,9 @@ The presence of persistent mounts means the mechanism does not delete all user f
 
 ## Operational consequence
 
-Teachers learned through experience which locations survived reboot. Informal handover carried that knowledge between staff, and some of it was lost as teachers changed. The approximately 6 GB persistent partition also became too small for accumulated teaching material. Vitali later identified the small partition size as a configuration mistake in the team's 2024 installation.
+Teachers learned through experience which locations survived reboot. Informal handover carried that knowledge between staff, and some of it was lost as teachers changed. The approximately 6 GB persistent partition became too small for accumulated teaching material. Vitali later identified the small size as a configuration mistake.
+
+On 2026-07-26, the team backed up the persistent files from all nine working Nkoarisambu clients, reflashed the clients, resized the persistent partition to approximately 20 GB, and restored the files.
 
 ## Missing technical record
 
@@ -46,3 +48,4 @@ See:
 
 - [`../../ujima-fieldbook/findings/automatic-reset-protects-stability-but-can-destroy-work.md`](../../ujima-fieldbook/findings/automatic-reset-protects-stability-but-can-destroy-work.md)
 - [`../../ujima-fieldbook/field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md`](../../ujima-fieldbook/field-notes/2026/2026-07-22-nkoarisambu-classroom-observation.md)
+- [`../../ujima-fieldbook/field-notes/2026/2026-07-26-nkoarisambu-raspberry-pi-lab-repair.md`](../../ujima-fieldbook/field-notes/2026/2026-07-26-nkoarisambu-raspberry-pi-lab-repair.md)
