@@ -8,6 +8,8 @@ The repository is named `ujima-os-knowledge-base` and is split into three areas:
 - [`ujima-product/`](ujima-product/README.md) — product principles, requirements, ideas, decisions, and open questions.
 - [`ujima-technical/`](ujima-technical/README.md) — architecture, configurations, procedures, scripts, and implementation notes.
 
+The UjimaOS source code is maintained in a separate public repository, [`vitalipe/ujima-os`](https://github.com/vitalipe/ujima-os). See [Source code](ujima-technical/README.md#source-code) for how the two repositories relate.
+
 Work completed before 2026 is documented as **pre-UjimaOS field work**. It informed UjimaOS, but it must not be described as a UjimaOS deployment.
 
 ## Purpose
@@ -34,6 +36,10 @@ This is not marketing material. It is an evidence-first record of what was attem
 
 Initial structure created on 2026-07-21 from field history and the first 2026 return visit to Nkoarisambu Secondary School.
 
+Updated on 2026-09-29 with the rest of the 2026 field work: the Peace Matunda inspection, the first two UjimaOS deployments at Kimundo and Nkoarisambu, and general notes about the Tengeru area.
+
 ## License
 
 Team-authored text is released under [CC0 1.0 Universal](LICENSE.md). Media is excluded from CC0 and may not be reused by third parties without explicit written permission. See [`LICENSE.md`](LICENSE.md) for the full scope.
+
+The UjimaOS source code is licensed separately in [its own repository](https://github.com/vitalipe/ujima-os/blob/master/LICENSE.md); the CC0 dedication here does not cover it.

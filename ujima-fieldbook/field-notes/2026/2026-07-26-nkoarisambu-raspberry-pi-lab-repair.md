@@ -8,7 +8,7 @@ participants:
   - Godson
   - Stewart
   - Alex
-last_updated: 2026-07-27
+last_updated: 2026-09-29
 ---
 
 # Nkoarisambu Raspberry Pi Lab Inspection and Repair
@@ -134,10 +134,30 @@ The following are Vitali's current interpretations, not direct field facts:
 - Failure mode of the tenth Raspberry Pi
 - Whether Bluetooth tethering previously provided working internet access
 
+## Later clarification, recorded 2026-09-29
+
+Vitali clarified the history of the display cables. The text above is unchanged.
+
+- The micro-HDMI cables replaced during this visit were custom-ordered by a local shop for the 2024 installation. They failed after about two years.
+- The adapters used as replacements came from the team's own stock, brought from abroad. They were not bought locally. The interpretation above could be read as saying that adapters were available in local shops; that was not the case.
+- Standard HDMI cables are common locally.
+- In 2026 the shop had grown, and the team could not reach its owner to order replacement cables.
+
+The lesson Vitali draws is that an adapter with a standard HDMI cable is a better choice than a dedicated micro-HDMI cable. See [Replaceable Parts Should Be Common Locally](../../findings/replaceable-parts-should-be-common-locally.md).
+
+Later events at this site:
+
+- [UjimaOS demonstration, September 2026](2026-09-06-nkoarisambu-ujimaos-demo.md)
+- [UjimaOS installation, 2026-09-13](2026-09-13-nkoarisambu-ujimaos-installation.md)
+
 ## Related media
 
-The image contains no people and has been approved for publication.
+The images contain no people and have been approved for publication.
 
 ![Low-battery warning on a Nkoarisambu workstation](../../media/2026/nkoarisambu/low.jpeg)
 
 *The standard desktop displayed a small low-battery notification for a wireless keyboard.*
+
+![Bluetooth tethering entries in the desktop's quick settings, with one device name covered](../../media/2026/nkoarisambu/tethering.jpeg)
+
+*Saved Bluetooth tethering entries on one client. A personal device name has been covered in two places.*

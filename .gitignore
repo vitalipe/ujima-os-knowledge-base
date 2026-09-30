@@ -3,3 +3,4 @@
 /private/
 *.tmp
 .DS_Store
+/tmp/

@@ -2,12 +2,14 @@
 type: architecture
 status: accepted
 date: 2026-07-24
-last_updated: 2026-07-24
+last_updated: 2026-09-30
 ---
 
 # App Storage Across A/B Slots and System Rollback
 
 Provenance: design brainstorm between Vitali and Claude (Fable 5), 2026-07-24.
+
+The design below is unchanged from 2026-07-24. A comparison with the shipped code was added on 2026-09-29 under [Implementation status](#implementation-status).
 
 Target milestone: UjimaOS v0.3. Items assigned to later milestones are committed design but are not part of the v0.3 implementation.
 
@@ -119,3 +121,34 @@ There is no on-device diagnosis that labels an app failure as a downgrade-compat
 - User-install arrival path, including pack format, token gating, and disk-full refusal text: UjimaOS v0.4 with the admin panel.
 - Profile hidden-set: UjimaOS v0.3.
 - Validation-result cache keyed by `(slot-version, app-hash)`: only if measurement shows that the boot-time validation sweep is too slow.
+
+## Implementation status
+
+Checked against the UjimaOS v0.5.2 source on 2026-09-29. This section compares the design with the code. It does not change the design.
+
+### Matches the design
+
+- The catalog is the union of two trees, scanned at boot. See [`runtime/config/ujimad.edn`](https://github.com/vitalipe/ujima-os/blob/v0.5.2/runtime/config/ujimad.edn).
+- An app in storage overrides a built-in app with the same directory name.
+- An invalid app directory is skipped and logged. An invalid app in storage therefore does not hide the built-in version. See [`loader.clj`](https://github.com/vitalipe/ujima-os/blob/v0.5.2/runtime/src/ujima/desktop/app/catalog/loader.clj).
+- There is no `apps.edn` index. The directory scan is the catalog.
+- The scan reads and does not write.
+
+### Differs from the design
+
+- **Paths.** The design gives `/ujima/apps/<name>/` as the working path of the addon tree. In the code, `/ujima/apps` holds the built-in apps and `/ujima/storage/apps` holds the addons.
+
+### Not found in v0.5.2
+
+- **Hidden-set.** The design schedules an admin-gated hidden-set for v0.3. No such setting was found. An app can declare `hidden` in its own `app.edn`, and the runtime uses that flag to show the Console only while an admin USB stick is inserted. See [`app.clj`](https://github.com/vitalipe/ujima-os/blob/v0.5.2/runtime/src/schema/ujima/app.clj).
+- **Addon install path.** The design schedules it for v0.4 with the admin panel. The Console's Update page, added in v0.5.2, installs system packs. No path for installing an app was found.
+- **Use built-in version.** No such admin action was found.
+- **The `readelf` lint.** No such check was found.
+
+"Not found" means that a search of the source and the changelog did not find it. It does not mean the team has dropped it.
+
+### Field evidence since the design
+
+The first A/B update on deployed machines took place at Kimundo on 2026-09-17, and no machine failed its trial boot. See the [2026 installs and upgrades record](../operations/2026-field-installs-and-upgrades.md).
+
+No addon apps have been installed at either UjimaOS site. The addon tree has not yet been used in the field.

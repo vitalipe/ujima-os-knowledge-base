@@ -1,5 +1,7 @@
 # Glossary
 
+Terms that belong to UjimaOS itself, such as Circle, Console, focus mode, pack, and slot, are defined in the project glossary, [`CONTEXT.md`](../CONTEXT.md).
+
 ## Content server
 
 A local machine serving offline educational content and, in some deployments, shared files.

@@ -2,7 +2,7 @@
 type: product-decision
 status: accepted
 date: 2026-07-24
-last_updated: 2026-07-24
+last_updated: 2026-09-29
 ---
 
 # Rollback Is for Machines
@@ -53,3 +53,12 @@ Recovery from a disliked but working update uses a replacement update pack deliv
 Record automatic rollback events locally once the admin panel ships, and collect the counters through the offline maintenance or update exchange.
 
 Review one school term of field data for evidence of demand for human undo. If that demand appears, revisit the per-slot and versioned-app storage alternatives needed to support app-level undo.
+
+## Status of the validation plan, 2026-09-29
+
+The decision is unchanged. This note records what has happened since.
+
+- The administration surface shipped in v0.4.0 as the Console.
+- The first A/B update on deployed machines took place at Kimundo on 2026-09-17. No machine failed its trial boot. See the [2026 installs and upgrades record](../../ujima-technical/operations/2026-field-installs-and-upgrades.md).
+- v0.5.2 added an update from a USB stick that starts the new version behind a screen asking whether to keep it or go back. That screen gives a person a choice during the trial boot. Whether this fits the decision that human undo is not a feature has not been discussed.
+- No recording of rollback events was found in the v0.5.2 source or changelog. The validation plan has not started.

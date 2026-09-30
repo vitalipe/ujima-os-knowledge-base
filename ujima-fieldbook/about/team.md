@@ -1,7 +1,7 @@
 ---
 type: team
 status: active
-last_updated: 2026-07-21
+last_updated: 2026-09-30
 ---
 
 # Team
@@ -24,9 +24,15 @@ Photographer and local tour guide who helps with the physical layer of installat
 
 Software developer actively involved in UjimaOS design, application-layer work, technical support, and navigating technical language and cultural context.
 
-## Team photograph
+## Dani
 
-In the 2024 team photograph, the people shown from left to right are Stewart, Godson, Kobi, and Vitali.
+AI and automation engineer ([GitHub](https://github.com/soferdani)). Dani joined the field work on the ground in early September 2026 and took part in the UjimaOS demonstration at Nkoarisambu.
+
+## Team photographs
+
+In the [2024 team photograph](../media/2024/team.jpg), the people shown from left to right are Stewart, Godson, Kobi, and Vitali.
+
+In the [2026 team photograph](../media/2026/team.jpeg), taken in Arusha National Park, the people shown from left to right are Stewart, Dani, Vitali, and Godson.
 
 ## Working model
 

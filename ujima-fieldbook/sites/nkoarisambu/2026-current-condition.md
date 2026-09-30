@@ -3,12 +3,14 @@ type: site-status
 site: nkoarisambu
 date: 2026-07-26
 status: provisional
-last_updated: 2026-07-27
+last_updated: 2026-09-29
 ---
 
 # Nkoarisambu Current Condition - July 2026
 
 This snapshot combines evidence from visits between 2026-07-20 and 2026-07-26. The 2026-07-26 visit included backup, reflash, storage resizing, and direct boot testing of the Raspberry Pi clients.
+
+**Later change:** this page describes the lab while it ran Ubuntu. On 2026-09-13 the lab's machines were re-flashed with UjimaOS v0.5.0. The storage and reset model described below no longer applies to the running system. See the [2026 UjimaOS installation](2026-ujimaos-installation.md). The page is kept unchanged below as the July record.
 
 ## Hardware
 
